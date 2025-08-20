@@ -1,0 +1,84 @@
+/* Modern and beautiful styling for screenplay elements */
+
+.ProseMirror [data-type="scene-heading"] {
+  font-family: 'Courier Prime', monospace;
+  font-size: 1.2em; /* Slightly larger */
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 2em; /* More vertical space */
+  margin-bottom: 1.5em;
+  text-align: left;
+  padding-left: 1.5in;
+  padding-right: 1in;
+  color: #f0f0f0; /* Lighter text for better contrast */
+}
+
+.ProseMirror [data-type="action"] {
+  font-family: 'Courier Prime', monospace;
+  font-size: 1.1em;
+  margin-top: 1.2em;
+  margin-bottom: 1.2em;
+  text-align: left;
+  padding-left: 1.5in;
+  padding-right: 1in;
+  color: #e0e0e0;
+}
+
+.ProseMirror [data-type="character"] {
+  font-family: 'Courier Prime', monospace;
+  font-size: 1.2em; /* Slightly larger */
+  font-weight: bold; /* Make character names bold */
+  text-transform: uppercase;
+  margin-top: 2em;
+  margin-bottom: 0.3em; /* Less space before parenthetical/dialogue */
+  text-align: center;
+  padding-left: 3.5in;
+  padding-right: 3.5in;
+  color: #f0f0f0;
+}
+
+.ProseMirror [data-type="parenthetical"] {
+  font-family: 'Courier Prime', monospace;
+  font-size: 1.1em; /* Slightly smaller than character/dialogue */
+  font-style: italic;
+  margin-top: 0;
+  margin-bottom: 0.3em;
+  text-align: center;
+  padding-left: 2.75in;
+  padding-right: 2.75in;
+  color: #e0e0e0;
+}
+
+.ProseMirror [data-type="dialogue"] {
+  font-family: 'Courier Prime', monospace;
+  font-size: 1.15em;
+  margin-top: 0;
+  margin-bottom: 1.5em;
+  text-align: left;
+  padding-left: 2.5in;
+  padding-right: 2in;
+  color: #f0f0f0;
+}
+
+.ProseMirror [data-type="transition"] {
+  font-family: 'Courier Prime', monospace;
+  font-size: 1.2em; /* Slightly larger */
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 2em;
+  margin-bottom: 1.5em;
+  text-align: right;
+  padding-right: 1.5in;
+  color: #f0f0f0;
+}
+
+/* General ProseMirror adjustments for a polished look */
+.ProseMirror p {
+  margin: 0;
+  line-height: 1.5; /* Adjusted line height for better readability */
+}
+
+.ProseMirror {
+  white-space: pre-wrap;
+  caret-color: #61dafb; /* Accent color cursor */
+}

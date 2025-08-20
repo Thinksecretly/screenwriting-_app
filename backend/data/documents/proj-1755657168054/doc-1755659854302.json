@@ -1,0 +1,696 @@
+{
+  "id": "doc-1755659854302",
+  "projectId": "proj-1755657168054",
+  "name": "FirstDrafts (TwoStrings1)",
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "FirstDrafts"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "written by"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Adam j"
+          }
+        ]
+      },
+      {
+        "type": "sceneHeading",
+        "content": [
+          {
+            "type": "text",
+            "text": "EXT. JEFF'S HOUSE - FRONT YARD - DAY"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "JEFF WALTENS(late 20s, male, in shape) is mowing his yard on a riding lawnmower wearing headphones. The lines are straight and clean. Yard is immaculate. "
+          }
+        ]
+      },
+      {
+        "type": "transition",
+        "content": [
+          {
+            "type": "text",
+            "text": "CUT TO:"
+          }
+        ]
+      },
+      {
+        "type": "sceneHeading",
+        "content": [
+          {
+            "type": "text",
+            "text": "EXT. RICKY HOUSE - FRONT YARD - CONTINUOUS"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "RICKY MEADOWS( late 30s, male) is Jeff's neighbor across the street. He is also mowing his front yard on his riding mower. The lines are an 8 out of 10. "
+          }
+        ]
+      },
+      {
+        "type": "transition",
+        "content": [
+          {
+            "type": "text",
+            "text": "CUT TO:"
+          }
+        ]
+      },
+      {
+        "type": "sceneHeading",
+        "content": [
+          {
+            "type": "text",
+            "text": "INT. JESSICA'S CAR - CONTINUOUS"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "JESSICA PARSONS (early 30s, female) is cruising down Jeff's road headed north listening to music. "
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Ahead Jeff makes a wide turn on onto the street with his mower right as Jessica approaches. "
+          }
+        ]
+      },
+      {
+        "type": "transition",
+        "content": [
+          {
+            "type": "text",
+            "text": "CUT TO:"
+          }
+        ]
+      },
+      {
+        "type": "sceneHeading",
+        "content": [
+          {
+            "type": "text",
+            "text": "INT. NATALIE'S CAR - CONTINUOUS"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "NATALIE EVENRY (early 20s, female) is driving down Ricky's street headed south listening to a podcast. "
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Ahead Ricky makes a wide turn into the street with his mower right as Jessica and Natalie approach. "
+          }
+        ]
+      },
+      {
+        "type": "transition",
+        "content": [
+          {
+            "type": "text",
+            "text": "CUT TO:"
+          }
+        ]
+      },
+      {
+        "type": "sceneHeading",
+        "content": [
+          {
+            "type": "text",
+            "text": "EXT. MAPLE STREET - LOOKING DOWN - CONTINUOUS"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "All four are headed for a smash crash. Time freezes before the collision. a MAN (tall, slender)  dressed in all black approaches from off screen. "
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "He clicks through his sunglasses and the colors around shift with each click. He lands on rose colored and we see a vibrating red line stretching out from each person marking the exact path they came from. "
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Stretching in front of each person a vibrating green line shows all four meeting to a point in the middle and stopping there. "
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "The man in black grabs a PEN from his pocket and slowly moves Natalie's and Jessica's green lines so they swerve around each other. He then turns off both mowers and walks away."
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "When he leaves time resumes and everyone's green line shoots out into different directions as they all avoid being road soup. "
+          }
+        ]
+      },
+      {
+        "type": "sceneHeading",
+        "content": [
+          {
+            "type": "text",
+            "text": "INT. WILL'S APARTMENT - MORNING"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "The apartment is small and lived in messy. WILL (25 M) sits and his dining room table and stares at his turtle ARNOLD (a turtle) "
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "You understand. You get it."
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Arnold stops for a moment in the tank and looks at Will. He swims across the tank and onto his BURGER AQUARIUM STATUE. He lays there and closes his eyes. "
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "I don't know either buddy."
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Arnold blinks. Will Drops some lettuce into his tank. "
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "Eat up. I'll see you after work."
+          }
+        ]
+      },
+      {
+        "type": "sceneHeading",
+        "content": [
+          {
+            "type": "text",
+            "text": "EXT. MAPLE ST - DAY CONTINUED"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Will makes his way down the street and notices ambulances and and police cars in front of MRS. WINTHROP's house. Its the calm after the storm and police are milling about. A small crowd of neighbors are watching from the side walk. A TALL GIRAFFE BUSH TOPIARY stands in the middle of MRS Winthrop's back yard"
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "REBECCA"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "I heard She hated that giraffe with ever bone in here body."
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "What happened?"
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "REBECCA"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "MR. Winthrop. Gone. I heard gun shots."
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "Jesus"
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "REBECCA"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "My money is on MRS. Winthrop sacking the old bagger."
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "STACY"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "Rebs stop."
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "REBECCA"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "What? He had it coming up at all hours of the night pruning his giraffe"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Will looks into the backyard and see 3 PLASTIC FLAMINGOS that are placed next to the Vegetable garden. He stands there and stares at them as others throw accusations and neighborly advice around to each other."
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "The flamingo closest to Will turns its head and looks back at him. Winks, and flies away over the giraffe and into the crisp fall air over the city. "
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Will looks back at the small crowd seeing if anyone noticed. They didn't"
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "Did you see that?"
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "REBECCA"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "See what dear?"
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "The flamingo, it flew away."
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "REBECCA"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "Is that code for something."
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "NO the flamingo, right there it flew away."
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "All three look together at the yard with the three plastic flamingos. All there, none defying the laws of reality."
+          }
+        ]
+      },
+      {
+        "type": "sceneHeading",
+        "content": [
+          {
+            "type": "text",
+            "text": "INT. ARNOLDS TANK - DAY"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Arnold eats a piece of lettuce. "
+          }
+        ]
+      },
+      {
+        "type": "sceneHeading",
+        "content": [
+          {
+            "type": "text",
+            "text": "INT. MOE'S RECORD SHOP - DAY"
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Will walks to the wall to change out a poster. Natalie is behind the counter go through a collection that was just sold to the store. "
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "NATALIE"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "Hipster music reference joke here alex."
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "More music joke"
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "NATALIE"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "Why do the music joke"
+          }
+        ]
+      },
+      {
+        "type": "character",
+        "content": [
+          {
+            "type": "text",
+            "text": "WILL"
+          }
+        ]
+      },
+      {
+        "type": "dialogue",
+        "content": [
+          {
+            "type": "text",
+            "text": "Music joke music joke."
+          }
+        ]
+      },
+      {
+        "type": "action",
+        "content": [
+          {
+            "type": "text",
+            "text": "Will looks out through the window at an old lady who is "
+          }
+        ]
+      }
+    ]
+  },
+  "createdAt": "2025-08-20T03:17:34.302Z",
+  "updatedAt": "2025-08-20T03:17:34.302Z"
+}

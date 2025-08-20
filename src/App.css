@@ -1,0 +1,376 @@
+:root {
+  font-family: 'Inter', sans-serif; /* Modern sans-serif font */
+  line-height: 1.6; /* Slightly increased line height for readability */
+  font-weight: 400;
+
+  color-scheme: dark; /* Explicitly dark theme */
+  color: #e0e0e0; /* Light gray text */
+  background-color: #121212; /* Deeper, richer dark background */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #61dafb; /* Cyan-like for links (React blue) */
+  text-decoration: none;
+}
+a:hover {
+  color: #a6c8ff;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* Ensure html and body take full height */
+  overflow: auto; /* Allow scrolling on the body */
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-width: 100vw;
+  min-height: 100vh; /* Keep min-height for overall layout */
+}
+
+h1 {
+  font-size: 2.8em; /* Slightly larger for impact */
+  line-height: 1.2;
+  color: #ffffff; /* Pure white for headings */
+  margin-bottom: 30px; /* More space below heading */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); /* Subtle text shadow */
+}
+
+button {
+  border-radius: 6px; /* Slightly less rounded */
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle border */
+  padding: 0.8em 1.5em; /* More padding */
+  font-size: 0.95em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #282828; /* Darker button background */
+  color: #e0e0e0;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.1s ease;
+}
+button:hover {
+  background-color: #3a3a3a;
+  border-color: #61dafb; /* Accent color on hover */
+  transform: translateY(-2px); /* More pronounced lift */
+}
+button:active {
+  transform: translateY(0); /* Press down effect */
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+  outline-color: #61dafb; /* Accent color for focus */
+}
+
+/* App Layout */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #121212; /* Main background */
+  color: #e0e0e0;
+}
+
+/* Header */
+.app-header {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #1a1a1a; /* Darker header */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  position: relative;
+}
+
+.app-header .sidebar-toggle {
+  background: none;
+  border: none;
+  color: #e0e0e0;
+  font-size: 1.2em;
+  cursor: pointer;
+  margin-right: 20px;
+  transition: color 0.2s ease;
+}
+
+.app-header .sidebar-toggle:hover {
+  color: #61dafb;
+}
+
+.app-header .document-title {
+  margin: 0;
+  font-size: 1.8em;
+  color: #ffffff;
+  flex-grow: 1; /* Take available space */
+  text-align: left;
+}
+
+.app-header .toolbar {
+  display: flex;
+  gap: 10px;
+  padding: 0; /* Remove padding as it's now in header */
+  background-color: transparent; /* No background for toolbar in header */
+  box-shadow: none; /* No shadow for toolbar in header */
+  border-bottom: none; /* No border for toolbar in header */
+  position: static; /* Not sticky in header */
+}
+
+.app-header .toolbar button {
+  padding: 8px 15px; /* Smaller buttons in header */
+  font-size: 0.85em;
+  flex-direction: row; /* Icons and text side-by-side */
+  min-width: auto;
+}
+
+.app-header .toolbar button .svg-inline--fa {
+  margin-bottom: 0;
+  margin-right: 8px; /* Space between icon and text */
+  font-size: 1em;
+}
+
+.app-header .toolbar button .button-label {
+  display: inline; /* Show label inline */
+}
+
+.app-header .toolbar button.active {
+  background-color: #61dafb; /* Accent color for active button */
+  color: #1a1a1a; /* Dark text on accent background */
+  border-color: #61dafb;
+}
+
+.app-header .toolbar button.active:hover {
+  background-color: #4ac0e0; /* Slightly darker accent on hover */
+  border-color: #4ac0e0;
+}
+
+/* Main Content Area */
+.main-area {
+  display: flex;
+  flex-grow: 1;
+  position: relative; /* For sidebar transition */
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #1e1e1e;
+  padding: 25px 20px;
+  height: calc(100vh - 70px); /* Adjust height for header */
+  overflow-y: auto;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.5);
+  color: #e0e0e0;
+  position: sticky; /* Make sidebar sticky */
+  top: 0;
+  left: 0;
+  transition: transform 0.3s ease-in-out; /* Smooth transition for open/close */
+  flex-shrink: 0; /* Prevent shrinking */
+}
+
+.sidebar-closed {
+  transform: translateX(-100%); /* Hide sidebar */
+  position: absolute; /* Take out of flow when closed */
+}
+
+/* Editor Content Area */
+.editor-content-area {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  transition: margin-left 0.3s ease-in-out; /* Transition for content shift */
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sidebar-header h2 {
+  margin: 0;
+  color: #ffffff;
+}
+
+.sidebar-header button {
+  background-color: #3a3a3a;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.sidebar-header button:hover {
+  background-color: #4a4a4a;
+}
+
+.project-selector button {
+  width: 100%;
+  text-align: left;
+  background-color: transparent;
+  border: none;
+  padding: 10px 15px;
+  margin-bottom: 5px;
+  color: #e0e0e0;
+  transition: background-color 0.2s ease;
+}
+
+.project-selector button:hover {
+  background-color: #3a3a3a;
+}
+
+.project-selector button.active {
+  background-color: #4a4a4a;
+  font-weight: bold;
+}
+
+.project-documents {
+  margin-top: 30px;
+  border-top: 1px solid #444;
+  padding-top: 20px;
+}
+
+.project-documents h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.project-documents ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.project-documents li {
+  padding: 8px 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Distribute space between doc name and delete button */
+  gap: 10px;
+  position: relative; /* For positioning delete button */
+}
+
+.project-documents li .document-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-grow: 1; /* Allow document name to take available space */
+  padding: 5px 0; /* Add some padding for click area */
+}
+
+.project-documents li:hover {
+  background-color: #3a3a3a;
+}
+
+.project-documents li.active {
+  background-color: #3a3a3a; /* Darker active state */
+  font-weight: bold;
+}
+
+.delete-document-button {
+  background-color: transparent;
+  border: none;
+  color: #e0e0e0;
+  cursor: pointer;
+  font-size: 0.9em;
+  padding: 5px;
+  border-radius: 50%; /* Circular button */
+  transition: background-color 0.2s ease, color 0.2s ease;
+  opacity: 0; /* Hidden by default */
+  pointer-events: none; /* Disable interaction when hidden */
+}
+
+.project-documents li:hover .delete-document-button {
+  opacity: 1; /* Show on hover */
+  pointer-events: all; /* Enable interaction on hover */
+  background-color: rgba(255, 0, 0, 0.2); /* Subtle red background on hover */
+  color: #ff6b6b; /* Lighter red icon */
+}
+
+.delete-document-button:hover {
+  background-color: rgba(255, 0, 0, 0.4); /* Darker red on button hover */
+  color: #ff3b3b; /* Even lighter red icon */
+}
+
+.add-document-button {
+  width: 100%;
+  margin-top: 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.add-document-button:hover {
+  background-color: #0056b3;
+}
+
+.sidebar-actions {
+  margin-top: 30px;
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-actions button {
+  width: 100%;
+  text-align: left;
+  background-color: transparent;
+  border: none;
+  padding: 10px 15px;
+  color: #e0e0e0;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-actions button:hover {
+  background-color: #3a3a3a;
+}
+
+/* Editor container */
+.editor-container {
+  flex-grow: 1;
+  width: 850px; /* Slightly wider editor */
+  max-width: 95%; /* More responsive max-width */
+  margin: 25px auto; /* More vertical margin */
+  background-color: #1a1a1a; /* Match toolbar background */
+  border-radius: 12px; /* More rounded corners */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6); /* Deeper shadow */
+  padding: 40px; /* More internal padding */
+  overflow-y: auto;
+  border: 1px solid #2a2a2a; /* Softer border */
+}
+
+/* ProseMirror editor styling */
+.ProseMirror {
+  min-height: calc(100vh - 280px); /* Adjusted min-height */
+  text-align: left;
+  color: #f0f0f0; /* Lighter text for better contrast */
+  line-height: 1.7; /* Increased line height for readability */
+  font-size: 1.15em; /* Slightly larger font size */
+}
+
+.ProseMirror:focus {
+  outline: none;
+  border-color: #61dafb; /* Accent color cursor */
+}
